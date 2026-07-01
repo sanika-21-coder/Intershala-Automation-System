@@ -85,25 +85,6 @@ InternshalaAutomation/
 │
 └── README.md
 ```
-
----
-
-## 🖥️ Screenshots
-
-### Home Page
-Add screenshot here:
-
-```markdown
-![Home Page](assets/home-page.png)
-```
-
-### Dashboard
-Add screenshot here:
-
-```markdown
-![Dashboard](assets/dashboard.png)
-```
-
 ---
 
 ## ⚙️ Installation
@@ -148,17 +129,6 @@ http://localhost:3000
 - LinkedIn profile analyzer
 - Real-time company updates
 - Advanced analytics dashboard
-
----
-
-## 👨‍💻 Developer
-
-**Gaurav Kumar**
-
-### Connect With Me
-
-- GitHub: https://github.com/rajput620
-- LinkedIn: https://www.linkedin.com/in/gaurav-kumar-4b1552170
 
 ---
 
