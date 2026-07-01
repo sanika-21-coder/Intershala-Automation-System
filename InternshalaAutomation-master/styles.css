@@ -1,0 +1,380 @@
+/* Reset and Base Layout */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Specific Backgrounds */
+.home-bg {
+  background: linear-gradient(to right, #fceabb, #f8b500);
+  min-height: 100vh;
+}
+
+.login-bg {
+  background-color: #ADD8E6;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup-bg {
+  background-color: #ADD8E6;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Page Wrapper */
+.page-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.home-header {
+  background-color: #0077ff;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.home-header nav a {
+  color: white;
+  margin-left: 1.5rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Main Content */
+.home-main {
+  padding: 3rem 6%;
+}
+
+/* Section Styling */
+section {
+  margin-bottom: 4rem;
+  color: #222;
+}
+
+/* Intro Section */
+.intro-bg {
+  background: rgba(255, 255, 255, 0.6);
+  padding: 2rem;
+  border-radius: 12px;
+  font-weight: 500;
+}
+
+.intro h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.intro ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.intro ul li {
+  margin: 0.5rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.intro ul li::before {
+  content: '✔';
+  position: absolute;
+  left: 0;
+  color: #0077ff;
+  font-weight: bold;
+}
+
+/* Trusted By */
+.trusted-by .logos {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.trusted-by img {
+  width: 100px;
+  filter: brightness(0) invert(1);
+}
+
+/* Testimonials */
+.testimonial-cards {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.testimonial {
+  background-color: rgba(214, 58, 58, 0.15);
+  padding: 1.5rem;
+  border-radius: 10px;
+  max-width: 300px;
+  backdrop-filter: blur(4px);
+}
+
+/* Stats Section */
+.stat-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.stat-boxes div {
+  background: rgba(214, 58, 58, 0.15);
+  padding: 1.5rem;
+  border-radius: 10px;
+  min-width: 200px;
+  backdrop-filter: blur(4px);
+  text-align: center;
+}
+
+/* Footer (No background color) */
+.home-footer {
+  width: 100%;
+  color: rgb(39, 37, 37);
+  padding: 2rem 6%;
+  text-align: center;
+  box-sizing: border-box;
+  margin-top: auto;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.footer-content div {
+  margin-bottom: 1rem;
+}
+
+.footer-content a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-content a:hover {
+  text-decoration: underline;
+}
+
+/* New Footer Section - Light Black Background */
+.footer-section {
+  background-color: #1f1e1e;
+  color: white;
+  padding: 0.5rem 6%;
+  text-align: center;
+}
+
+.footer-section h4 {
+  margin-bottom: 0.5rem;
+}
+
+.footer-section p {
+  font-size: 0.9rem;
+  margin: 0.3rem 0;
+}
+
+.footer-section a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 0.6rem;
+}
+
+.footer-section a:hover {
+  text-decoration: underline;
+}
+
+.footer-section-light-black {
+  background-color: #333;
+  color: white;
+  padding: 3rem;
+  text-align: center;
+}
+
+.footer-section-content h4 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.footer-section-content p {
+  margin-bottom: 1rem;
+}
+
+.footer-section-content .social-links {
+  font-size: 1rem;
+}
+
+.footer-section-content .social-links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+
+.footer-section-content .social-links a:hover {
+  text-decoration: underline;
+}
+
+/* Login & Signup Container Styling */
+.login-container, .signup-container {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  border: 5px solid transparent;
+  border-radius: 8px;
+  background-clip: padding-box;
+  animation: gradient-border 4s linear infinite;
+}
+
+@keyframes gradient-border {
+  0% {
+    border-color: #360e86;
+  }
+  25% {
+    border-color: #c13c0f;
+  }
+  50% {
+    border-color: #50d387;
+  }
+  75% {
+    border-color: #920929;
+  }
+  100% {
+    border-color: #74ebd5;
+  }
+}
+
+.login-container h2, .signup-container h2 {
+  margin-bottom: 1.5rem;
+}
+
+.login-container input, .signup-container input {
+  width: 100%;
+  padding: 0.75rem;
+  margin: 0.5rem 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.login-container button, .signup-container button {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #0077ff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.login-container button:hover, .signup-container button:hover {
+  background-color: #005bb5;
+}
+
+.login-container p, .signup-container p {
+  margin-top: 1rem;
+}
+
+.login-container a, .signup-container a {
+  color: #0077ff;
+  text-decoration: none;
+}
+
+
+
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background styling */
+.get-started-bg {
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+  color: #fff;
+  font-family: 'Arial', sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.get-started-container {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 10px;
+  width: 80%;
+  max-width: 600px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 2em;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 1.1em;
+  line-height: 1.8;
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.bullet {
+  font-size: 1.5em;
+  margin-right: 10px;
+  color: #ffb03b;
+}
+
+button {
+  background-color: #5b727f;
+  color: #22b7b2;
+  font-size: 1.2em;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #8936b3;
+}
+
+
+.get-started-container {
+
+  padding: 30px;
+  border-radius: 10px;
+  width: 80%;
+  max-width: 600px;
+  text-align: center;
+  border: 3px solid #d21f1f; /* Orange border */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* Smooth shadow */
+}
+
+
